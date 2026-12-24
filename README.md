@@ -4,7 +4,7 @@
 
 ---
 
-> **🔗 國三會考四科衝刺系列：** [🔬 自然](https://wumingmm100.github.io/cap-science-5yr/) ｜ [📐 數學](https://wumingmm100.github.io/cap-math-5yr/) ｜ [🌍 社會](https://wumingmm100.github.io/cap-society-5yr/) ｜ [🔤 英文](https://wumingmm100.github.io/cap-english-5yr/)
+> **🔗 國三會考五科全制霸系列：** [🔬 自然](https://wumingmm100.github.io/cap-science-5yr/) ｜ [📐 數學](https://wumingmm100.github.io/cap-math-5yr/) ｜ [🌍 社會](https://wumingmm100.github.io/cap-society-5yr/) ｜ [🔤 英文](https://wumingmm100.github.io/cap-english-5yr/) ｜ [📖 國文](https://wumingmm100.github.io/cap-chinese-5yr/)
 
 ## 🚀 兩種使用方式（皆完全免費）
 
