@@ -4,7 +4,7 @@
 
 ---
 
-> 📐 同時準備數學科？點此前往姊妹站：[111–115 國中數學會考衝刺中心](https://wumingmm100.github.io/cap-math-5yr/)
+> **🔗 國三會考三科衝刺系列：** 🔬 **[自然科（250 題）](https://wumingmm100.github.io/cap-science-5yr/)** ｜ 📐 [數學科（135 題含非選）](https://wumingmm100.github.io/cap-math-5yr/) ｜ 🌍 [社會科（270 題）](https://wumingmm100.github.io/cap-society-5yr/)
 
 ## 🚀 兩種使用方式（皆完全免費）
 

@@ -65,7 +65,17 @@
     @media (min-width: 640px) { h1 { font-size: 22px; } }
     h2 { margin: 0 0 4px; font-size: 16px; }
     h3 { margin: 4px 0 0; font-size: 15px; }
-    .header-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+    .subject-nav {
+      display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px;
+      padding: 3px; border-radius: 10px; background: var(--bg); border: 1px solid var(--border);
+    }
+    .snav-link {
+      padding: 5px 10px; border-radius: 7px; font-size: 12px; font-weight: 700;
+      text-decoration: none; color: var(--fg); transition: opacity .15s;
+    }
+    .snav-link:hover { background: var(--card); }
+    .snav-link.current { background: var(--primary); color: var(--primary-fg); }
+    .header-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 8px; }
     .stats-4 { display: grid; grid-template-columns: repeat(4, minmax(60px, 1fr)); gap: 8px; text-align: center; flex-shrink: 0; }
     .stat-box { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 8px 6px; }
     .stat-num { font-size: 18px; font-weight: 700; }
@@ -153,7 +163,11 @@
         <h1>國三自然會考衝刺中心：250 題原圖題庫 × 課本重點 × 影音建議</h1>
         <p class="muted" style="margin:0;">單一 HTML 完整內嵌 250 題官方原圖、20 篇題組、逐題詳解、網路影音教學連結與 33 單元重點，下載後免連網即可刷題！</p>
         <div class="header-actions">
-          <a href="https://wumingmm100.github.io/cap-math-5yr/" class="btn btn-secondary">📐 切換至數學科 ⇄</a>
+          <div class="subject-nav" aria-label="三科會考衝刺切換">
+            <a href="https://wumingmm100.github.io/cap-science-5yr/" class="snav-link current">🔬 自然</a>
+            <a href="https://wumingmm100.github.io/cap-math-5yr/" class="snav-link">📐 數學</a>
+            <a href="https://wumingmm100.github.io/cap-society-5yr/" class="snav-link">🌍 社會</a>
+          </div>
           <button type="button" data-action="download-html" class="btn btn-primary">📥 下載完整離線版 HTML（分享給同學）</button>
           <button type="button" data-action="export-bookmarks" class="btn btn-secondary">📤 匯出我的錯題本 (CSV)</button>
           <button type="button" data-action="toggle-theme" id="theme-btn" class="btn">🌙 切換深／淺色</button>
